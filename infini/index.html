@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iNFiNiTa MeNTe · Tarjeta de Visita Digital</title>
+    <meta name="description"
+        content="Tarjeta de visita digital alegre y divertida de iNFiNiTa MeNTe. Mentes tranquilas, futuros brillantes.">
+    <link rel="stylesheet" href="style.css">
+    <!-- QR Code generation library from CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Business Card Container -->
+    <main class="card-container" id="business-card">
+
+        <!-- Profile & Header Section -->
+        <section class="profile-section">
+            <div class="profile-pic-container">
+                <!-- Sparkling SVG stars around the profile picture -->
+                <svg class="sparkle-icon sparkle-1" viewBox="0 0 24 24">
+                    <path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8z" />
+                </svg>
+                <svg class="sparkle-icon sparkle-2" viewBox="0 0 24 24">
+                    <path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8z" />
+                </svg>
+                <img class="profile-pic" src="logo.png" alt="Logotipo iNFiNiTa MeNTe">
+            </div>
+
+            <h1 class="company-name">iNFiNiTa MeNTe</h1>
+            <p class="company-subtitle">Mentes tranquilas, futuros brillantes</p>
+
+            <div class="status-badge">
+                <span class="status-dot"></span>
+                <span>¡ÚNETE AL MOVIMIENTO!</span>
+            </div>
+        </section>
+
+        <!-- Separator -->
+        <div class="wavy-separator"></div>
+
+        <!-- Contact & Social Links Grid -->
+        <nav class="links-grid" aria-label="Enlaces de contacto">
+
+             <!-- Página Web -->
+            <a href="https://infinitamente.com.mx" target="_blank" rel="noopener" class="icon-btn website"
+                title="Página Web">
+                <div class="icon-btn-inner website-inner">
+                    <img src="squirrel-icon.png" alt="Página Web" class="website-icon">
+                </div>
+            </a>
+
+            <!-- WhatsApp -->
+            <a href="https://wa.me/528114540155" target="_blank" rel="noopener" class="icon-btn whatsapp"
+                title="WhatsApp">
+                <div class="icon-btn-inner">
+                    <svg viewBox="0 0 24 24" fill="#25d366">
+                        <path
+                            d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.067 5.348 5.397.02 11.967.02c3.182.001 6.176 1.24 8.428 3.497 2.25 2.256 3.487 5.253 3.485 8.435-.006 6.616-5.337 11.943-11.91 11.943-2.005-.001-3.975-.508-5.729-1.472L0 24zm6.59-4.846c1.62.962 3.21 1.464 4.76 1.467 5.38 0 9.75-4.368 9.75-9.71 0-2.585-1.01-5.02-2.84-6.85C16.43 2.23 14 1.22 11.97 1.22c-5.385 0-9.76 4.37-9.76 9.712 0 1.764.484 3.48 1.4 5.01l-1.018 3.71 3.83-.997-.374-.15zm11.378-5.183c-.31-.155-1.838-.907-2.122-1.01-.284-.105-.49-.156-.697.155-.207.31-.8.1-1.007 1.24-.207.206-.413.258-.72.1-.31-.155-1.31-.483-2.5-1.543-.925-.824-1.547-1.84-1.728-2.148-.18-.308-.02-.475.136-.63.14-.14.31-.36.464-.54.154-.18.206-.31.31-.515.102-.206.05-.387-.024-.54-.078-.155-.697-1.677-.954-2.302-.25-.6-.527-.52-.722-.53-.186-.01-.4-.01-.614-.01-.215 0-.567.08-.862.4-.297.32-1.134 1.107-1.134 2.7 0 1.593 1.157 3.13 1.318 3.337.16.207 2.277 3.477 5.518 4.877.77.333 1.37.533 1.84.68.775.244 1.48.21 2.037.127.62-.093 1.84-.75 2.1-1.437.26-.687.26-1.277.18-1.4-.08-.124-.286-.206-.596-.36z" />
+                    </svg>
+                </div>
+            </a>
+
+          
+            <!-- Facebook -->
+            <a href="https://www.facebook.com/infinitamentesaludemocional/" target="_blank" rel="noopener" class="icon-btn facebook"
+                title="Facebook">
+                <div class="icon-btn-inner">
+                    <svg viewBox="0 0 24 24" fill="#3b5998">
+                        <path
+                            d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z" />
+                    </svg>
+                </div>
+            </a>
+
+              <!-- Instagram -->
+            <a href="https://www.instagram.com/infinita.mente.mx/" target="_blank" rel="noopener" class="icon-btn instagram"
+                title="Instagram">
+                <div class="icon-btn-inner">
+                    <svg viewBox="0 0 24 24" fill="#ff78a5">
+                        <path
+                            d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8A3.6 3.6 0 0 0 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6A3.6 3.6 0 0 0 16.4 4H7.6m9.65 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z" />
+                    </svg>
+                </div>
+            </a>
+            
+        </nav>
+
+
+
+        <!-- Main CTA Button - AGREGAR CONTACTO -->
+        <button class="cta-button bounce-hover" id="add-contact-btn">
+            <svg viewBox="0 0 24 24">
+                <path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z" />
+            </svg>
+            AGREGAR CONTACTO
+        </button>
+
+        <!-- Card Footer -->
+        <footer class="card-footer">
+            <div class="divider-line"></div>
+            <p class="footer-text"><span>✦</span> COLABORA CON NOSOTROS <span>✦</span></p>
+        </footer>
+
+    </main>
+
+
+
+    <!-- Custom Scripts -->
+    <script>
+        // 1. Dynamic vCard Downloader (.vcf)
+        document.getElementById('add-contact-btn').addEventListener('click', function () {
+            // vCard format template
+            const vcardData = [
+                'BEGIN:VCARD',
+                'VERSION:3.0',
+                'URL:https://wa.me/528114540155',
+                'URL:https://instagram.com/infinita.mente.mx',
+                'URL:https://www.facebook.com/infinitamentesaludemocional/',
+                'URL:https://infinitamente.com.mx',
+                'END:VCARD'
+            ].join('\r\n');
+
+            // Create blob and download trigger
+            const blob = new Blob([vcardData], { type: 'text/vcard;charset=utf-8' });
+            const url = window.URL.createObjectURL(blob);
+            const newLink = document.createElement('a');
+            newLink.download = 'iNFiNiTa_MeNTe.vcf';
+            newLink.href = url;
+            newLink.setAttribute('style', 'display: none');
+            document.body.appendChild(newLink);
+            newLink.click();
+
+            // Clean up
+            document.body.removeChild(newLink);
+            window.URL.revokeObjectURL(url);
+        });
+
+        // 2. Share Modal Controls
+        const shareModal = document.getElementById('share-modal-overlay');
+        const openShareBtn = document.getElementById('open-share-btn');
+        const closeShareBtn = document.getElementById('close-modal-btn');
+        const copyLinkBtn = document.getElementById('copy-link-btn');
+        const copyBtnText = document.getElementById('copy-btn-text');
+
+        let qrCodeGenerated = false;
+
+        function openModal() {
+            shareModal.classList.add('active');
+
+            // Generate QR code dynamically when first opened, pointing to current URL
+            if (!qrCodeGenerated) {
+                // Fallback text if current URL is local/file protocol
+                let currentUrl = window.location.href;
+                if (currentUrl.startsWith('file://')) {
+                    currentUrl = 'https://infinitamente.com';
+                }
+
+                try {
+                    new QRCode(document.getElementById("qr-code"), {
+                        text: currentUrl,
+                        width: 170,
+                        height: 170,
+                        colorDark: "#2d2f3b",
+                        colorLight: "#f7f9fc",
+                        correctLevel: QRCode.CorrectLevel.H
+                    });
+                    qrCodeGenerated = true;
+                } catch (e) {
+                    console.error("Error generating QR code:", e);
+                    document.getElementById("qr-code").innerHTML = "<p style='color: red; font-weight: bold;'>QR Code Error</p>";
+                }
+            }
+        }
+
+        function closeModal() {
+            shareModal.classList.remove('active');
+            copyBtnText.innerText = "Copiar Enlace de Tarjeta";
+        }
+
+        openShareBtn.addEventListener('click', openModal);
+        closeShareBtn.addEventListener('click', closeModal);
+
+        // Close modal by clicking outside
+        shareModal.addEventListener('click', function (e) {
+            if (e.target === shareModal) {
+                closeModal();
+            }
+        });
+
+        // 3. Copy Link Action
+        copyLinkBtn.addEventListener('click', function () {
+            let currentUrl = window.location.href;
+            if (currentUrl.startsWith('file://')) {
+                currentUrl = 'https://infinitamente.com.mx';
+            }
+
+            navigator.clipboard.writeText(currentUrl).then(() => {
+                copyBtnText.innerText = "¡Enlace Copiado! 🎉";
+                setTimeout(() => {
+                    copyBtnText.innerText = "Copiar Enlace de Tarjeta";
+                }, 3000);
+            }).catch(err => {
+                console.error('Error al copiar el enlace: ', err);
+                copyBtnText.innerText = "No se pudo copiar 😢";
+            });
+        });
+    </script>
+</body>
+
+</html>
